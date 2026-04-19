@@ -1,0 +1,9 @@
+.checkbox {
+  appearance: none;
+  border-radius: 50%;
+  border: 2px solid hsl(234, 39%, 85%);
+  color: white;
+}
+.checkbox:checked {
+  background: linear-gradient(hsl(192, 100%, 67%), hsl(280, 87%, 65%));
+}
